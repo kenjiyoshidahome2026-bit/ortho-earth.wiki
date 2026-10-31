@@ -2,7 +2,7 @@
 
 # Ortho Earth wiki
 
-**maplibre + cesium − mercator = ortho-earth.** A serverless WebGPU / WebGL2 orthographic map engine and GIS workstation, built from scratch with zero runtime dependencies. It runs entirely in the browser: always a globe, no flat Mercator (the flat world map is Equal Earth).
+**ortho-earth = maplibre x cesium - mercator + alpha.** A serverless WebGPU / WebGL2 orthographic map engine and GIS workstation, built from scratch with zero runtime dependencies. It runs entirely in the browser: always a globe, no flat Mercator (the flat world map is Equal Earth).
 
 - Site: [www.ortho-earth.com](https://www.ortho-earth.com) · Japan 3D map: [/japan/](https://www.ortho-earth.com/japan/) · World globe: [/globe/](https://www.ortho-earth.com/globe/) · MapLibre gallery: [/maplibre/](https://www.ortho-earth.com/maplibre/) · Cesium Sandcastle: [/sandcastle/](https://www.ortho-earth.com/sandcastle/)
 - Quick start: `npm i @ortho-earth/globe`, then `createGlobe({ target: "#map" })`, or keep MapLibre code with `@ortho-earth/globe/maplibre`, or Cesium code with `@ortho-earth/cesium`.

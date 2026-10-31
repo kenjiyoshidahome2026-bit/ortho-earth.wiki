@@ -2,7 +2,7 @@
 
 # Ortho Earth wiki
 
-**maplibre + cesium − mercator = ortho-earth。** サーバー不要の WebGPU / WebGL2 正射図法の地図エンジンと GIS ワークステーション。実行時の依存はゼロで、すべてブラウザの中で動きます。常に地球儀で、平らなメルカトルはありません（平らな世界地図は Equal Earth）。
+**ortho-earth = maplibre x cesium - mercator + alpha。** サーバー不要の WebGPU / WebGL2 正射図法の地図エンジンと GIS ワークステーション。実行時の依存はゼロで、すべてブラウザの中で動きます。常に地球儀で、平らなメルカトルはありません（平らな世界地図は Equal Earth）。
 
 - サイト：[www.ortho-earth.com](https://www.ortho-earth.com) ・ 日本の 3D 地図：[/japan/](https://www.ortho-earth.com/japan/) ・ 世界の地球儀：[/globe/](https://www.ortho-earth.com/globe/) ・ MapLibre の例：[/maplibre/](https://www.ortho-earth.com/maplibre/) ・ Cesium Sandcastle：[/sandcastle/](https://www.ortho-earth.com/sandcastle/)
 - すぐ使う：`npm i @ortho-earth/globe` して `createGlobe({ target: "#map" })`。MapLibre のコードは `@ortho-earth/globe/maplibre`、Cesium のコードは `@ortho-earth/cesium` でそのまま動きます。
